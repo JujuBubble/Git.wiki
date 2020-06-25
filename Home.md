@@ -2,9 +2,9 @@ Welcome to the Git wiki!
 
 # Dependency Graph
 
-[[wiki/images/Design_Dep_Graph.png]]
+[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Design_Dep_Graph.png]]
 
 # UML
 
-[[wiki/images/Design_UML.png]]
+[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Design_UML.png]]
 
