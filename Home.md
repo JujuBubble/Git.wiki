@@ -8,7 +8,7 @@ Top repos is loosely defined as repos with the most stars. For simplicity, repos
 
 - Use MVVM
 - Use Dagger for dependency injection
-- Use Jetpack Paging Library => DataSource + Factory backed by ApolloClient and RxJava. This will provide loading with pagination.
+- Use Jetpack Paging Library => DataSource + Factory backed by ApolloClient and RxJava. This will provide loading with pagination and allow caching of the next page request to retry if the request fails (e.g. due to network connectivity)
 
 ### Dependency Graph
 
@@ -56,6 +56,11 @@ A sample call will be:
 
 ## Screenshots
 
-[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Loading.png]] [[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_List.png]] [[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Swipe_Refresh.png]] 
-[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Page_Error.png]] 
-[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Error.png]]
+#### Loading and Swipe Refresh
+[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Loading.png]] [[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Swipe_Refresh.png]]
+
+#### List
+[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_List.png]] 
+
+#### Error (Refresh | Next Page)
+[[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Error.png]] [[https://github.com/JujuBubble/Git/blob/master/wiki/images/Screen_Page_Error.png]] 
