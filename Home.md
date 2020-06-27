@@ -2,7 +2,7 @@ Welcome to the Git app wiki!
 
 This is a sample app that checks the top repositories on Github and shows title, author’s image and description of repository as a staggered column.
 
-Top repos is loosely defined as repos with the most stars. For simplicity, repos with stars greater than 10k will be queried. At the moment of this wiki's writing, the query is expected to return 1k+ results.
+Top repos is loosely defined as repos with the most stars. For simplicity, repos with stars greater than 1600 will be queried. At the moment of this wiki's writing, the query is expected to return 15k+ results.
 
 ## Design Approach
 
