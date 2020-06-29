@@ -6,7 +6,7 @@ Top repos is loosely defined as repos with the most stars. For simplicity, repos
 
 ## Builds
 
-[Download the APK here](https://github.com/JujuBubble/Git/raw/master/wiki/builds/GitStage.apk)
+[Download the APK here](https://github.com/JujuBubble/Git/raw/master/wiki/builds/Git.apk.zip)
 
 ## Design Approach
 
