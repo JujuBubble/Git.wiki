@@ -4,11 +4,17 @@ This is a sample app that checks the top repositories on Github and shows title,
 
 Top repos is loosely defined as repos with the most stars. For simplicity, repos with stars greater than 1600 will be queried. At the moment of this wiki's writing, the query is expected to return 15k+ results.
 
+## Builds
+
+[Download the APK here](https://github.com/JujuBubble/Git/raw/master/wiki/builds/GitStage.apk)
+
 ## Design Approach
 
 - Use MVVM
 - Use Dagger for dependency injection
-- Use Jetpack Paging Library => DataSource + Factory backed by ApolloClient and RxJava. This will provide loading with pagination and allow caching of the next page request to retry if the request fails (e.g. due to network connectivity)
+- Use Jetpack Paging Library
+  - ViewModelFactory and ViewModel lifecycle handling
+  - DataSource + Factory backed by ApolloClient and RxJava. This will provide loading with pagination and allow caching of the next page request to retry if the request fails (e.g. due to network connectivity)
 
 ### Dependency Graph
 
